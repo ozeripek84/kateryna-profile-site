@@ -1,4 +1,4 @@
-# kate-solo.github.io
+# Kateryna Ipek, profile page
 
 My profile page: one static page, no framework, no cookies, nothing loaded from other sites.
 
