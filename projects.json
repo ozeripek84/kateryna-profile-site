@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Card fraud",
+    "url": "https://github.com/kate-solo/credit-card-fraud-detection",
+    "scene": "fraud",
+    "scene_text": "Bank cards ride a belt through a scanner; one turns red and is dropped into a tray",
+    "problem": "Spots fraud in card payments, where only 492 of 284,807 are fraudulent.",
+    "result": "0.806",
+    "means": "of its alerts are real fraud, up from 0.525. The model stayed the same; only the threshold moved.",
+    "note": "It still finds 0.847 of the fraud, against 0.867 before. Tested on 56,962 payments; the threshold was chosen on that same test set.",
+    "tools": ["Python", "scikit-learn", "XGBoost", "Keras", "SMOTE"]
+  },
+  {
+    "name": "Why people quit",
+    "url": "https://github.com/kate-solo/bootcamp_data_analytics_portfolio/tree/main/project_4_tableau_ibm_hr_employee_attrition",
+    "scene": "attrition",
+    "scene_text": "Two teams of nine: two people walk out of the unhappy one, one walks out of the happy one",
+    "problem": "Shows an HR team, in a Tableau dashboard, who leaves and what those people have in common.",
+    "result": "22.84%",
+    "means": "of the staff least satisfied with their job left, against 11.33% of the most satisfied.",
+    "note": "1,470 employees in IBM’s HR sample data. A link between the two, not a proven cause.",
+    "tools": ["Tableau", "Python", "Pandas"]
+  },
+  {
+    "name": "Price against rating",
+    "url": "https://github.com/kate-solo/bootcamp_data_analytics_portfolio/tree/main/project_3_eda_amazon_sales",
+    "scene": "prices",
+    "scene_text": "Price stacks of four products end up at very different heights while the stars above them stay level",
+    "problem": "Checks whether dearer products on Amazon earn better ratings.",
+    "result": "3.8 to 4.29",
+    "means": "is all the average rating moves across ten categories, while the average price runs from 360.72 to 24,840.19 rupees.",
+    "note": "1,465 product listings. A higher price does not buy a better rating.",
+    "tools": ["Python", "Pandas", "Matplotlib", "Seaborn"]
+  },
+  {
+    "name": "What a car should cost",
+    "url": "https://github.com/kate-solo/bootcamp_machine_learning_portfolio/blob/main/Linear%20Regression%20Project-2%20(Auto%20Scout%20Project)%20Student%20Raw%20-%20Done.ipynb",
+    "scene": "cars",
+    "scene_text": "Toy cars drive into a gauge with a question mark and come out with a price tag",
+    "problem": "Estimates the price of a car from its age, mileage, engine and equipment.",
+    "result": "0.910",
+    "means": "R² on cars the model had never seen, against 0.869 for plain linear regression.",
+    "note": "15,915 AutoScout24 listings, 3,183 of them kept back for the test. Lasso beat Ridge and Elastic Net.",
+    "tools": ["Python", "scikit-learn", "Pandas"]
+  },
+  {
+    "name": "Where games sell",
+    "url": "https://github.com/kate-solo/bootcamp_data_analytics_portfolio/tree/main/project_2_eda_video_game_sales",
+    "scene": "games",
+    "scene_text": "Discs are dealt onto four stacks for North America, Europe, Japan and the rest, the first one by far the tallest",
+    "problem": "Breaks the video game market down by region, platform, genre and publisher.",
+    "result": "~49%",
+    "means": "of global sales came from North America. Europe was second, Japan third.",
+    "note": "16,598 games. Action was the top genre, with ~19.5% of sales.",
+    "tools": ["Python", "Pandas", "Matplotlib", "Seaborn"]
+  }
+]
